@@ -1,5 +1,9 @@
 # ESP32 Spotify Controller & Macropad
 
+<p align="center">
+  <img width="400" height="300" alt="20261220_200903" src="https://github.com/user-attachments/assets/0d734c7c-0fde-4d68-b9f0-79f6a082005a" />
+</p>
+
 An ESP32-based desktop companion featuring a **macropad**, **real-time Spotify display** with synced lyrics, and a **BME680 weather station** in a 3-mode carousel.
 
 ## Overview
